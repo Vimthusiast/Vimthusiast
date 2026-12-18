@@ -12,5 +12,5 @@
   ![Wakapi Badge](https://waka.jofh.me/api/badge/Vimthusiast/interval:any/project:tempest)
 - [postfixc](https://git.jofh.me/Vimthusiast/postfixc): Compile PostFix programs to fast, native executables.
   ![Wakapi Badge](https://waka.jofh.me/api/badge/Vimthusiast/interval:any/project:postfixc)
-- [Hackatable](https://github.com/Vimthusiast/hackatable): Airtable for [Hack Clubbers](https://hackclub.com/).
+- [Hackatable](https://codeberg.org/hackatable/hackatable): Airtable for [Hack Clubbers](https://hackclub.com/).
   ![Wakapi Badge](https://waka.jofh.me/api/badge/Vimthusiast/interval:any/project:hackatable)
