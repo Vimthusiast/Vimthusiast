@@ -6,11 +6,19 @@
 
 **Non-Exhaustive List Of My Projects:**
 
-- [TinySys](https://git.jofh.me/Vimthusiast/tinysys): A kernel written in Zig.
+- [TinySys]: A kernel written in Zig to learn about kernels. Many concepts taken from [Linux].
   ![Wakapi Badge](https://waka.jofh.me/api/badge/Vimthusiast/interval:any/project:tinysys)
-- [TempestDB](https://codeberg.org/Vimthusiast/tempest): A database written in Zig (originally Rust).
+- [TempestDB]: A database written in Zig (originally Rust). Still in the prototyping phase.
   ![Wakapi Badge](https://waka.jofh.me/api/badge/Vimthusiast/interval:any/project:tempest)
-- [postfixc](https://git.jofh.me/Vimthusiast/postfixc): Compile PostFix programs to fast, native executables.
+- [postfixc]: Compile PostFix programs to *faster*, native executables.
   ![Wakapi Badge](https://waka.jofh.me/api/badge/Vimthusiast/interval:any/project:postfixc)
-- [Hackatable](https://codeberg.org/hackatable/hackatable): Airtable for [Hack Clubbers](https://hackclub.com/).
+- [Hackatable]: A lightweight and easy to use spreadsheet database for [Hack Clubbers][Hackclub].
+  A lot of knowledge I obtained when making the first [TempestDB] prototype went into this.
   ![Wakapi Badge](https://waka.jofh.me/api/badge/Vimthusiast/interval:any/project:hackatable)
+
+[TinySys]: https://git.jofh.me/Vimthusiast/tinysys
+[TempestDB]: https://codeberg.org/Vimthusiast/tempest
+[postfixc]: https://git.jofh.me/Vimthusiast/postfixc
+[Hackatable]: https://codeberg.org/hackatable/hackatable
+[Linux]: https://kernel.org
+[Hackclub]: https://hackclub.com
