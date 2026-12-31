@@ -1,5 +1,9 @@
 # About Me
 
+<a href="https://heatmap.shymike.dev?id=867&timezone=Europe%2FBerlin&cell_size=11&padding=2&labels=true&theme=dark&standalone=true" title="Click to view detailed data for each day!">
+    <img alt="Hackatime activity heatmap" src="https://heatmap.shymike.dev?id=867&timezone=Europe%2FBerlin&cell_size=11&padding=2&labels=true&theme=dark">
+</a>
+
 > [!IMPORTANT]
 > Please check out my main Git-host on https://git.jofh.me/Vimthusiast or find me on https://codeberg.org/Vimthusiast.
 > I do still have a [GitHub Account](https://github.com/Vimthusiast), but I would like to keep that one at rest.
